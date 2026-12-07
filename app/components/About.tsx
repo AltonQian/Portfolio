@@ -1,3 +1,4 @@
+import Image from "next/image";
 import AnimateOnScroll from "./AnimateOnScroll";
 
 export default function About() {
@@ -5,8 +6,8 @@ export default function About() {
     <section id="about" className="py-24 px-6">
       <div className="max-w-5xl mx-auto">
         <AnimateOnScroll>
-          <h2 className="text-3xl font-bold text-foreground mb-2">
-            <span className="text-accent font-mono text-xl mr-2">01.</span>
+          <h2 className="text-3xl font-bold text-foreground mb-2 font-chakra-petch">
+            {/* <span className="text-accent font-mono text-xl mr-2">01.</span> */}
             About Me
           </h2>
           <div className="h-px bg-card-border mb-12 max-w-md" />
@@ -25,7 +26,17 @@ export default function About() {
                 chart-plotters.
               </p>
               <p>
-                My interests lie at the intersection of{" "}
+                I love to build. I love exploring my creativity and create what my imagination desires. From highschool 
+                when I first started coding, I built a simple game that showed me how much creativity and logic goes into 
+                making software, even simple ones. I continued down this rabbit hole and found strong interest in just how much I can build in software.
+                Today, I&apos;m constantly
+                thinking of projects to build to solve problems that I and those around me encounter every day. 
+                I&apos;m also always trying to stay up to date with the latest technologies 
+                and trends in the software engineering world because I believe that staying up to date is crucial to building more advanced
+                software to solve more complex problems.
+              </p>
+              <p>
+                That's why my current interests lie at the intersection of{" "}
                 <span className="text-accent font-medium">AI/ML engineering</span> and
                 practical software development. I&apos;m particularly drawn to
                 building tools that leverage large language models, computer
@@ -40,32 +51,23 @@ export default function About() {
             </div>
           </AnimateOnScroll>
 
-          {/* Profile picture placeholder */}
+          {/* Profile picture */}
           <AnimateOnScroll>
-            <div className="relative group mx-auto md:mx-0">
-              <div className="relative w-64 h-64 rounded-lg overflow-hidden border-2 border-card-border group-hover:border-accent transition-colors duration-300">
-                <div className="w-full h-full bg-card-bg flex items-center justify-center text-muted">
-                  <div className="text-center">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      strokeWidth={1.5}
-                      stroke="currentColor"
-                      className="w-16 h-16 mx-auto mb-2 text-accent/60"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"
-                      />
-                    </svg>
-                    <p className="text-xs text-accent font-mono">Your photo here</p>
-                  </div>
-                </div>
+            <div className="relative group mx-auto md:mx-0 w-64 sm:w-72">
+              <div className="relative w-64 h-64 sm:w-72 sm:h-72 rounded-lg overflow-hidden border-2 border-card-border group-hover:border-accent transition-colors duration-300 bg-card-bg">
+                <Image
+                  src="/IMG_3255.PNG"
+                  alt="Alton Qian"
+                  fill
+                  sizes="(max-width: 640px) 256px, 288px"
+                  className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                  priority
+                />
+                {/* Subtle dark overlay that lifts on hover for interactive polish */}
+                <div className="absolute inset-0 bg-black/15 group-hover:bg-transparent transition-colors duration-300 pointer-events-none" />
               </div>
               {/* Decorative border offset */}
-              <div className="absolute -bottom-3 -right-3 w-64 h-64 rounded-lg border-2 border-accent -z-10 group-hover:translate-x-1 group-hover:translate-y-1 transition-transform duration-300 shadow-[0_0_15px_rgba(163,230,53,0.3)]" />
+              {/* <div className="absolute -bottom-3 -right-3 w-64 h-64 sm:w-72 sm:h-72 rounded-lg border-2 border-accent -z-10 group-hover:translate-x-1 group-hover:translate-y-1 transition-transform duration-300 shadow-[0_0_15px_rgba(163,230,53,0.3)]" /> */}
             </div>
           </AnimateOnScroll>
         </div>

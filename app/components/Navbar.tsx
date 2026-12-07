@@ -32,9 +32,9 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
         <a
           href="#hero"
-          className="text-lg font-semibold text-foreground hover:text-accent transition-colors"
+          className="font-playfair text-xl sm:text-2xl font-bold text-foreground hover:text-accent transition-colors tracking-tight"
         >
-          Alton Qian
+          {/* Alton Qian */}
         </a>
 
         {/* Desktop nav */}
@@ -51,7 +51,7 @@ export default function Navbar() {
           ))}
           <li>
             <a
-              href="/resume.pdf"
+              href="https://drive.google.com/file/d/1WZKMZrwpAf-bafowGZw4kskJsGpBBbAN/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm px-4 py-2 rounded-md border border-accent text-accent hover:bg-accent hover:text-black transition-all"

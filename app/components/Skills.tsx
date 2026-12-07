@@ -21,15 +21,6 @@ const SKILL_CATEGORIES = [
     title: "Technologies",
     items: ["Google Gemini API", "OpenAI API", "OpenCV"],
   },
-  {
-    title: "Coursework",
-    items: [
-      "Artificial Intelligence",
-      "Machine Learning",
-      "Software Construction",
-      "Data Structures & Algorithms",
-    ],
-  },
 ];
 
 export default function Skills() {
@@ -37,8 +28,8 @@ export default function Skills() {
     <section id="skills" className="py-24 px-6 bg-card-bg/50">
       <div className="max-w-5xl mx-auto">
         <AnimateOnScroll>
-          <h2 className="text-3xl font-bold text-foreground mb-2">
-            <span className="text-accent font-mono text-xl mr-2">04.</span>
+          <h2 className="text-3xl font-bold text-foreground mb-2 font-chakra-petch">
+            {/* <span className="text-accent font-mono text-xl mr-2">04.</span> */}
             Skills &amp; Technologies
           </h2>
           <div className="h-px bg-card-border mb-12 max-w-md" />

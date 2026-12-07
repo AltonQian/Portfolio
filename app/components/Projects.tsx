@@ -12,50 +12,52 @@ const PROJECTS: Project[] = [
   {
     title: "MC-Hammer",
     summary:
-      "An AI-powered VS Code extension that automatically resolves Git merge conflicts directly in the editor using concurrent LLM candidate generation and syntax validation.",
+      "AI-powered VS Code extension that automatically resolves Git merge conflicts directly in the editor",
     tech: ["Python", "TypeScript", "VS Code API", "OpenAI API"],
-    github: "https://github.com/AltonQian/mc-hammer",
+    github: "https://github.com/pratheek28/mc-hammer",
   },
   {
     title: "Real Estate Reality",
     badge: "Hackathon Winner",
     summary:
-      "A full-stack Chrome extension with a FastAPI backend that scrapes live Zillow listings to calculate real-time property investment yield metrics.",
+      "Full-stack Chrome extension that scrapes live Zillow listings to calculate real-time property investment yield metrics.",
     tech: ["FastAPI", "Playwright", "React", "Python"],
     github: "https://github.com/pranavgowrish/real-estate-reality",
   },
   {
     title: "Knight's Code",
+    badge: "Hackathon Winner",
     summary:
-      "An interactive coding education platform featuring in-browser code execution, Google OAuth authentication, and animated learning modules.",
+      "Interactive coding education game",
     tech: ["Next.js", "TypeScript", "React Query", "Framer Motion"],
     github: "https://github.com/pratheek28/Knight-s-Code",
   },
   {
     title: "Reel to Real",
+    badge: "Hackathon Winner",
     summary:
-      "An autonomous travel agent that converts social media travel videos into time-aware, optimized itineraries using multimodal AI and a custom TSP routing algorithm.",
+      "Autonomous travel agent that converts social media travel videos into optimized itineraries",
     tech: ["FastAPI", "React", "Twelve Labs", "Gemini API", "spaCy"],
     github: "https://github.com/pranavgowrish/reeltoreal",
   },
   {
     title: "Drones Space-Y",
     summary:
-      "An autonomous drone prototyping project with custom Python flight control logic engineered for competitive agility and budget efficiency.",
+      "Autonomous drone prototyping project",
     tech: ["Python", "Robotics", "Control Systems"],
     github: "https://github.com/acm-ucr/drones-space-y",
   },
   {
     title: "UCR Fencing Club Website",
     summary:
-      "An official club website developed with Next.js and Tailwind CSS featuring automated code quality and deployment pipelines via GitHub Actions.",
+      "Official club website for UCR Fencing",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "GitHub Actions"],
     github: "https://github.com/acm-ucr/fencing-website",
   },
   {
     title: "UCR Wushu Club Website",
     summary:
-      "A modern club landing page built with Next.js and Tailwind CSS that showcases schedules, events, and media with automated linting workflows.",
+      "Official club website for UCR Wushu",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Husky"],
     github: "https://github.com/acm-ucr/wushu-website",
   },
@@ -68,8 +70,8 @@ export default function Projects() {
         <AnimateOnScroll>
           <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-12">
             <div>
-              <h2 className="text-3xl font-bold text-foreground mb-2">
-                <span className="text-accent font-mono text-xl mr-2">03.</span>
+              <h2 className="px-16 text-3xl font-bold text-foreground mb-2 font-chakra-petch">
+                {/* <span className="text-accent font-mono text-xl mr-2">03.</span> */}
                 Projects
               </h2>
               <div className="h-px bg-card-border max-w-xs" />
@@ -103,7 +105,7 @@ export default function Projects() {
                 <div className="flex items-center justify-between w-full">
                   <div className="flex items-center gap-2">
                     {/* Terminal / Code Icon */}
-                    <div className="w-8 h-8 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-black transition-colors duration-300">
+                    {/* <div className="w-8 h-8 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-black transition-colors duration-300">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         viewBox="0 0 24 24"
@@ -117,7 +119,7 @@ export default function Projects() {
                         <polyline points="16 18 22 12 16 6" />
                         <polyline points="8 6 2 12 8 18" />
                       </svg>
-                    </div>
+                    </div> */}
 
                     {project.badge && (
                       <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-accent/15 text-accent border border-accent/30 font-medium">
@@ -166,7 +168,7 @@ export default function Projects() {
                   {project.tech.map((t) => (
                     <span
                       key={t}
-                      className="text-[10px] font-mono px-2 py-0.5 rounded bg-background text-muted group-hover:text-accent/90 border border-card-border group-hover:border-accent/30 transition-colors duration-200"
+                      className="text-[10px] font-mono px-2 py-0.5 text-muted group-hover:text-accent/90 border border-card-border group-hover:border-accent/30 transition-colors duration-200"
                     >
                       {t}
                     </span>

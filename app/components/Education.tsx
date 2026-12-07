@@ -5,8 +5,8 @@ export default function Education() {
     <section id="education" className="py-24 px-6">
       <div className="max-w-5xl mx-auto">
         <AnimateOnScroll>
-          <h2 className="text-3xl font-bold text-foreground mb-2">
-            <span className="text-accent font-mono text-xl mr-2">05.</span>
+          <h2 className="text-3xl font-bold text-foreground mb-2 font-chakra-petch">
+            {/* <span className="text-accent font-mono text-xl mr-2">05.</span> */}
             Education
           </h2>
           <div className="h-px bg-card-border mb-12 max-w-md" />
@@ -32,7 +32,7 @@ export default function Education() {
                 <div className="flex items-center gap-2">
                   <span className="text-accent">▹</span>
                   <span className="text-muted">
-                    Cumulative GPA:{" "}
+                    Cumulative GPA (Transferred):{" "}
                     <span className="text-foreground font-medium">3.92</span>
                   </span>
                 </div>
@@ -43,10 +43,8 @@ export default function Education() {
                 </p>
                 <div className="flex flex-wrap gap-2">
                   {[
-                    "Artificial Intelligence",
-                    "Machine Learning",
-                    "Software Construction",
-                    "Data Structures & Algorithms",
+                    "Modern Cryptography",
+                    "Computer Vision",
                   ].map((course) => (
                     <span
                       key={course}
@@ -75,6 +73,27 @@ export default function Education() {
                 Computer Science (Transfer)
               </p>
               <p className="text-muted">Riverside, CA</p>
+              <div className="mt-4">
+                <p className="text-sm text-muted mb-2">
+                  Relevant Coursework:
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {[
+                    "Data Structures & Algorithms",
+                    "Software Construction",
+                    "Artificial Intelligence",
+                    "Machine Learning",
+                    "Natural Language Processing",
+                  ].map((course) => (
+                    <span
+                      key={course}
+                      className="text-xs font-mono px-3 py-1 rounded-full bg-accent/5 text-accent/80 border border-accent/10"
+                    >
+                      {course}
+                    </span>
+                  ))}
+                </div>
+              </div>
             </div>
           </AnimateOnScroll>
         </div>

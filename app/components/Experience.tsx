@@ -31,6 +31,15 @@ const EXPERIENCES = [
       "Facilitated weekly workshops on DevOps workflows, training students in Git branching strategies, CMake build configurations, and automated GitHub Actions CI/CD pipelines.",
     ],
   },
+  {
+    title: "Spark Lead",
+    company: "ACM @ UCR",
+    period: "Mar. 2025 – Dec. 2025",
+    bullets: [
+      "Managed and mentored teams of 10+ developers as Scrum master in building front-end web apps using Next.js, TypeScript, TailwindCSS, and Git workflows (onboarding many students into their first software project).",
+      "Facilitated weekly stand-ups and implemented Agile Workflow practices to track progress, assign 10+ issues, and review 10+ pull requests to improve collaboration and ensure high-quality, maintainable code."
+    ],
+  }
 ];
 
 export default function Experience() {
@@ -38,8 +47,8 @@ export default function Experience() {
     <section id="experience" className="py-24 px-6 bg-card-bg/50">
       <div className="max-w-5xl mx-auto">
         <AnimateOnScroll>
-          <h2 className="text-3xl font-bold text-foreground mb-2">
-            <span className="text-accent font-mono text-xl mr-2">02.</span>
+          <h2 className="text-3xl font-bold text-foreground mb-2 font-chakra-petch">
+            {/* <span className="text-accent font-mono text-xl mr-2">02.</span> */}
             Experience
           </h2>
           <div className="h-px bg-card-border mb-12 max-w-md" />
@@ -56,7 +65,7 @@ export default function Experience() {
                   {/* Timeline dot */}
                   <div className="absolute left-0 md:left-8 top-2 w-3 h-3 -translate-x-[6px] rounded-full bg-accent shadow-[0_0_8px_rgba(163,230,53,0.55)]" />
 
-                  <div className="bg-card-bg border border-card-border rounded-lg p-6 hover:border-accent/30 transition-colors duration-300">
+                  {/* <div className="bg-card-bg border border-card-border rounded-lg p-6 hover:border-accent/30 transition-colors duration-300"> */}
                     <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-1">
                       <h3 className="text-xl font-semibold text-foreground">
                         {exp.title}
@@ -83,7 +92,7 @@ export default function Experience() {
                       ))}
                     </ul>
                   </div>
-                </div>
+                {/* </div> */}
               </AnimateOnScroll>
             ))}
           </div>

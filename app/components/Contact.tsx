@@ -56,8 +56,10 @@ export default function Contact() {
     <section id="contact" className="py-24 px-6">
       <div className="max-w-2xl mx-auto text-center">
         <AnimateOnScroll>
-          <p className="text-accent font-mono text-sm mb-4">06. What&apos;s Next?</p>
-          <h2 className="text-4xl font-bold text-foreground mb-6">
+          <p className="text-accent font-mono text-sm mb-4 ">
+            What&apos;s Next?
+          </p>
+          <h2 className="text-4xl font-bold text-foreground mb-6 font-chakra-petch">
             Get In Touch
           </h2>
           <p className="text-muted text-lg leading-relaxed mb-10">
@@ -66,15 +68,6 @@ export default function Contact() {
             for Summer 2027. Whether you have an opportunity, a question, or
             just want to connect — my inbox is always open.
           </p>
-        </AnimateOnScroll>
-
-        <AnimateOnScroll>
-          <a
-            href="mailto:qian.alton@gmail.com"
-            className="inline-block px-8 py-4 rounded-md border border-accent text-accent font-medium text-lg hover:bg-accent/10 transition-colors mb-12"
-          >
-            Say Hello
-          </a>
         </AnimateOnScroll>
 
         <AnimateOnScroll>

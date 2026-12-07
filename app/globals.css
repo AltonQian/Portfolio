@@ -33,6 +33,21 @@
   --color-muted: var(--muted);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-playfair: var(--font-playfair);
+  --font-chakra-petch: var(--font-chakra-petch);
+  --font-orbitron: var(--font-orbitron);
+}
+
+.font-playfair {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+.font-chakra-petch {
+  font-family: var(--font-chakra-petch), sans-serif;
+}
+
+.font-orbitron {
+  font-family: var(--font-orbitron), sans-serif;
 }
 
 html {
